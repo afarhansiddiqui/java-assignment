@@ -1,0 +1,102 @@
+package assign2;
+
+import java.util.Scanner;
+
+public class MedicalClinicUserInterface 
+{
+	//declaration of variables
+	private static final int ADD_PATIENT = 1;
+	private static final int ADD_APPOINTMENT = 2;
+	private static final int CANCEL_APPOINTMENT = 3;
+	private static final int LIST_APPOINTMENTS = 4;
+	private static final int QUIT = 5;
+
+	MedicalClinic clinic;
+	
+	//Scanner class allows user to take input
+	private Scanner in = new Scanner(System.in); 
+
+	public static void main(String[] args)
+	{
+		new MedicalClinicUserInterface().menu();
+	}
+	
+	public MedicalClinicUserInterface()
+	{
+		clinic = new MedicalClinic();
+	}
+
+	public void menu()
+	{	
+		int choice;
+
+		//loops the menu until user decides to exit the program
+		do{
+			//prompts user for a selection from menu
+			System.out.println("\nPlease make a choice: ");
+			System.out.println("1. Enter a new patient");
+			System.out.println("2. Make an appointment for a patient");
+			System.out.println("3. Cancel an appointment for a patient");
+			System.out.println("4. List all appointments");
+			System.out.println("5. Quit");
+
+			//takes input selected by user from menu
+			choice = in.nextInt();
+
+			//based on users choice the menu option is executed
+			switch(choice)
+			{
+			case ADD_PATIENT: addPatient();
+			case ADD_APPOINTMENT: addAppointment();
+			case CANCEL_APPOINTMENT: cancelAppointment();
+			case LIST_APPOINTMENTS: listAppointments();
+			}
+
+		}while(choice!=QUIT);
+
+		//displays exit message
+		System.out.println("Goodbye");
+	}
+	
+	public void addPatient()
+	{
+		System.out.println("Enter first name: ");
+		String firstName = in.next();
+		System.out.println("Enter last name: ");
+		String lastName = in.next();
+		System.out.println("Enter health card number: ");
+		String healthCardNumber = in.next();
+		System.out.println("Enter birth date DDMMYYYY: ");
+		String birthDate = in.next();
+		System.out.println("Enter the type of patient: ");
+		System.out.println("1. Maternity Patient");
+		System.out.println("2. OutPatient");
+		System.out.println("3. Regular Patient");
+	}
+	
+	public void addAppointment()
+	{
+		
+	}
+	
+	public void cancelAppointment()
+	{
+		
+	}
+	
+	public void listAppointments()
+	{
+		
+	}
+	
+	public void printDoctors()
+	{
+		
+	}
+	
+	public void printPatients()
+	{
+		
+	}
+
+}//end of class

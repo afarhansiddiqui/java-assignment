@@ -1,0 +1,61 @@
+package assign2;
+
+public class MaternityPatient extends Patient
+{
+	private OurDate dueDate;
+	private boolean nutritionTesting;
+
+	private MaternityPatient()
+	{
+
+	}
+
+	private MaternityPatient(String firstName, String lastName, int healthCardNumber, OurDate birthDate, OurDate dueDate, boolean nutritionTesting)
+	{
+		super(firstName, lastName, healthCardNumber, birthDate);
+		setDueDate(dueDate);
+		setNutritionTesting(nutritionTesting);
+	}
+
+	//method to get due date
+	public OurDate getDueDate() 
+	{   
+		return dueDate;  
+	}
+
+	//method to set due date
+	private void setDueDate(OurDate dueDate)
+	{
+		this.dueDate = dueDate;
+	}
+	
+	//method to get nutrition testing
+	public boolean getNutritionTesting() 
+	{   
+		return nutritionTesting;  
+	}
+
+	//method to set nutrition testing
+	private void setNutritionTesting(boolean nutritionTesting)
+	{
+		this.nutritionTesting = nutritionTesting;
+	}
+	
+	//method to display maternity patient information
+	public String toString() 
+	{
+		return "dueDate=" + dueDate + ", " + "nutritionTesting=" + nutritionTesting;		
+	} 
+
+	@Override
+	public boolean equals(Object obj)
+	{
+		return false;
+	}
+
+	public void hashcode()
+	{
+		
+	}
+
+}

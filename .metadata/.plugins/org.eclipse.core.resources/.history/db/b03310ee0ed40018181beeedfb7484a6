@@ -1,0 +1,55 @@
+package assign2;
+
+public class OutPatient extends Patient
+{
+	private double distanceFromClinic;
+	private boolean mobility;
+
+	private OutPatient()
+	{
+
+	}
+
+	private OutPatient(String firstName, String lastName, int healthCardNumber, OurDate birthDate, double distanceFromClinic, boolean mobility)
+	{
+
+	}
+	
+	public double getDistanceFromClinic()
+	{
+		return distanceFromClinic;
+	}
+	
+	private void setDistanceFromClinic()
+	{
+		this.distanceFromClinic = distanceFromClinic;
+	}
+	
+	public boolean getMobility()
+	{
+		return mobility;
+	}
+	
+	private void setMobility()
+	{
+		this.mobility = mobility;
+	}
+
+	//method to display out patient information
+	public String toString() 
+	{
+		return "distanceFromClinic=" + distanceFromClinic + ", " + "mobility=" + mobility;		
+	} 
+
+	@Override
+	public boolean equals(Object obj)
+	{
+		return false;
+	}
+
+	public void hashcode()
+	{
+		
+	}
+
+}

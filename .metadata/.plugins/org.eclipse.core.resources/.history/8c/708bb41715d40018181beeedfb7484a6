@@ -1,0 +1,85 @@
+package assign2;
+
+import java.util.ArrayList;
+
+public class MedicalClinic
+{
+	//declaration of variables
+	private ArrayList<Appointment> appointments = new ArrayList<Appointment>();
+	private ArrayList<Patient> patients = new ArrayList<Patient>();
+	private ArrayList<Doctor> doctors = new ArrayList<Doctor>();
+	private static int numberAppointments = 0;
+	private static int numberPatients = 0;
+	private static int numberDoctors = 0;
+	private static final int MAXAPPOINTMENTS = 5;
+	private static final int MAXPATIENTS = 5;
+	private static final int MAXDOCTORS = 5;
+
+	public MedicalClinic()
+	{
+		this.appointments = new ArrayList<Appointment>();
+		this.patients = new ArrayList<Patient>();
+		this.doctors = new ArrayList<Doctor>();
+	}
+
+	public void addPatient(String lastName, String firstName, int healthCardNumber, OurDate date, int patientType)
+	{
+		this.patients.add(new Patient(firstName, lastName, healthCardNumber, date));
+	}
+
+	public void addAppointment(Patient patient, Doctor doctor, OurDate date)
+	{
+		this.appointments.add(new Appointment(patient, doctor, date));
+	}
+
+	public void cancelAppointment(int index)
+	{
+		this.appointments.remove(index);
+	}
+
+	public int getNumberAppointments()
+	{
+		return this.numberAppointments;
+	}
+
+	public int getNumberPatients()
+	{
+		return this.numberPatients;
+	}
+
+	public int getNumberDoctors()
+	{
+		return this.numberDoctors;
+	}
+
+	public int getMaxAppointments()
+	{
+		return this.MAXAPPOINTMENTS;
+	}
+
+	public int getMaxPatients()
+	{
+		return this.MAXPATIENTS;
+	}
+
+	public int getMaxDoctors()
+	{
+		return this.MAXDOCTORS;
+	}
+
+	public ArrayList getDoctors()
+	{
+        return doctors;
+	}
+	
+	public ArrayList getPatients()
+	{
+        return patients;
+	}
+	
+	public ArrayList getAppointments()
+	{
+        return appointments;
+	}
+
+}
